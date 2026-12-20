@@ -1,0 +1,25 @@
+✔ all ingredient pairs work in either order and reveal only on sale or consumption (18.3785ms)
+✔ missing ingredients, out-of-range actions and an unfinished dish block transitions (1.303ms)
+✔ upgrades charge only valid purchases, cap at level two and improve the basket (0.360041ms)
+✔ two hands always hold different tools and any loadout can be recovered (1.287833ms)
+✔ two-slot bag can meet the three-item quota by depositing twice (17.259583ms)
+✔ enemies spawn away from the player, including after repeated bad random draws (36.1445ms)
+✔ three timed strikes do 1, 1, 2 damage and drop loot only on the killing blow (67.408083ms)
+✔ dodge evades a telegraphed hit and cannot be spammed (2.337083ms)
+✔ death and retry roll back deposits and preserve daytime upgrades, food and discoveries (24.948917ms)
+✔ dawn checks the quota and the final boss independently (1.576125ms)
+✔ complete three days on foot, bank supplies, kill the boss and reload the win (24.979708ms)
+✔ meal effects alter actual speed and attack damage, and a new meal replaces the old one (0.827666ms)
+✔ the equipped lantern slows nearby enemies and an upgrade improves that effect (3.703875ms)
+✔ mixed ingredient IDs cannot spend the same unit twice (1.146292ms)
+✔ a full pack gives the bank and bell priority over drops at the feet (0.73775ms)
+✔ saves accept actual checkpoints and reject incomplete, damaged and mid-night state (0.434417ms)
+✔ a single swing has one victim even inside a crowd (0.273ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 513.307417

@@ -1,0 +1,25 @@
+{
+  "name": "moonharbor",
+  "version": "1.0.0",
+  "description": "月汐食堂 Moon Tide • offline browser game",
+  "main": "src/main.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build": "node build.mjs",
+    "test:browser": "node test/play.mjs && node test/touch.mjs",
+    "test:mutations": "node test/mutations.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.1"
+  }
+}

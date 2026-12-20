@@ -1,0 +1,38 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>月汐食堂｜三夜試玩與驗收紀錄</title><style>
+*{box-sizing:border-box}body{margin:0;background:#fff9ec;color:#283938;font:16px/1.8 system-ui,"PingFang TC",sans-serif}main{max-width:1000px;margin:auto;padding:0 4.2% 70px}header,footer{display:flex;align-items:center;justify-content:space-between;padding:26px 0;border-bottom:2px solid #23423e;gap:10px}header b{font-weight:900;letter-spacing:.1em;color:#14655e}a{color:#126b62;font-weight:700;text-underline-offset:4px}header a{display:inline-block;text-decoration:none;background:#ffcf64;color:#3f2d20;padding:7px 21px;border:2px solid #372d24;box-shadow:0 3px #372d24;border-radius:28px;font-weight:800}h1{font-size:clamp(30px,5.5vw,54px);line-height:1.22;margin:40px 0 14px;letter-spacing:-.03em}h2{margin:38px 0 10px;line-height:1.4;font-size:26px;color:#0d645d}p{margin:10px 0 18px}strong{color:#145b54}section{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:25px 0}section div{background:#164e48;color:#fff8db;border-radius:15px;padding:12px 20px 15px}section b{display:block;font-size:32px;color:#ffdb7b;line-height:1.3}img{width:100%;display:block;border-radius:16px;box-shadow:0 3px #122e2c2c}figure{margin:0}figcaption{padding:9px 0;font-size:14px;color:#53605b}article{display:grid;grid-template-columns:1fr 1fr;gap:16px}.mobile{grid-template-columns:repeat(3,1fr)}table{border-collapse:collapse;width:100%;text-align:left;font-size:15px}th,td{padding:12px 9px;vertical-align:top;border-bottom:1px solid #c5d0bf}th{color:#10544e;background:#efe9d6}td:first-child{width:28%;font-weight:700}td:last-child{width:30%}aside{padding:16px 20px;border-left:5px solid #e4874e;background:#faedd3;margin:24px 0}nav{display:flex;gap:15px;flex-wrap:wrap}footer{font-size:13px;color:#526b68;border:0;margin-top:20px;border-top:2px solid #375b50}small{font-size:13px}.tag{font-weight:800;color:#a84925;letter-spacing:.1em;font-size:14px;margin-top:28px}.tag+h1{margin-top:9px}@media(max-width:610px){section div{padding:9px;font-size:12px}section b{font-size:23px}article{grid-template-columns:1fr}.mobile{gap:7px}table{font-size:13px}td,th{padding:7px 4px}header a{padding:5px 15px}header b{font-size:14px}}@media print{section div{color:#333}section b{color:#17504c}figure,tr,aside,section{break-inside:avoid}header a{display:none}h2{break-after:avoid}}
+</style></head><body><main>
+<header><b>月汐食堂　/　試玩紀錄</b><a href="index.html">開始遊戲 →</a></header>
+<div class="tag">2026.12.20　·　瀏覽器版 1.0</div>
+<h1>昨晚存進木箱的扇貝，<br>今天真的能下鍋嗎？</h1>
+<p>可以。第一晚把扇貝、海苔和松菇帶回木箱，敲鈴後，第二天倉庫裡三樣各一份。再煮一次海苔烤扇貝，扇貝和海苔扣完，松菇還在。這條路線把採集、入庫、換日與料理四個環節連在一起驗證。</p>
+<section><div><b>17 / 17</b>遊戲規則測試通過</div><div><b>5 / 5</b>故意加入的錯誤被攔下</div><div><b>3 晚</b>Chrome 從開店玩到通關</div></section>
+<figure><a href="evidence/start.png"><img alt="遊戲開局，貓廚師站在餐攤前，左邊是倉庫，右邊是夜鈴" src="evidence/start.png"></a><figcaption>從全新存檔進入。點餐攤或按 E 就能開始，不必先看教學。</figcaption></figure>
+<h2>這次怎麼分工</h2>
+<p>採用前一篇整理的 Garry Tan 工作方法。把角色動畫、場景餐攤和音效各交給一位代理，主程式由一人整合。另兩位審查者分別檢查遊戲規則和操作介面，其中一位直接寫出可重跑的測試。最後以打包後的 HTML 走完操作，確認看到的結果。這次在 Codex 內實作這套分工，沒有執行 gstack 套件，也沒有比較跨模型成本。</p>
+<h2>三天做了哪些選擇</h2>
+<article>
+<figure><a href="evidence/kitchen.png"><img src="evidence/kitchen.png" alt="選擇兩份食材"></a><figcaption><strong>第一天，先賣。</strong> 扇貝加海苔做成神祕料理，上菜後解鎖食譜，金幣從 0 變成 9。重開頁面仍有 9 枚。</figcaption></figure>
+<figure><a href="evidence/loadout.png"><img src="evidence/loadout.png" alt="煎鍋升至二級，裝備提籃"></a><figcaption><strong>第一晚前，花掉 8 枚。</strong> 煎鍋升至二級，手上留提籃。這套搭配能一次帶回 5 份食材。</figcaption></figure>
+<figure><a href="evidence/night3.png"><img src="evidence/night3.png" alt="夜裡遇到寄居蟹王"></a><figcaption><strong>第二天再賣，第三天自己吃。</strong> 金幣增至 10。最後一晚取得 25% 移速加成，帶回三份材料，擊敗寄居蟹王。</figcaption></figure>
+<figure><a href="evidence/cleared.png"><img src="evidence/cleared.png" alt="通關畫面，解鎖一道菜、賣出兩份"></a><figcaption><strong>敲鈴收工。</strong> 通關頁記錄賣了兩份，解鎖一道菜。這次重複做同一道，十種配方已另以規則測試驗證。</figcaption></figure>
+</article>
+<h2>哪些問題是試玩才發現的</h2>
+<table><thead><tr><th>發現方式</th><th>重現情境</th><th>修正與複驗</th></tr></thead><tbody>
+<tr><td>規則審查</td><td>換上提燈後，另外兩件裝備再也不能同時拿。</td><td>依裝備順序替換，驗證三種組合都能換回。</td></tr>
+<tr><td>規則審查</td><td>提袋滿時腳邊有掉落物，按 E 可能一直撿，無法入庫。</td><td>滿袋時優先處理木箱與鈴。另擋下會扣成負數的異常食材編號。</td></tr>
+<tr><td>操作審查</td><td>用鍵盤開夜鈴選單，焦點無法移到出發按鈕。窄螢幕邊緣的標籤也可能互相遮住。</td><td>加入選單焦點與 Tab 導覽。以 390 × 844 觸控模擬檢查標籤間距。</td></tr>
+<tr><td>首次瀏覽器流程</td><td>賣出第一道菜後，夜鈴選單的同名變數讓任務數量讀取失敗。</td><td>分開焦點和任務變數。從新存檔重跑到第三晚。</td></tr>
+<tr><td>第三晚收工</td><td>已達標的收工按鈕整顆浮動，怪物數量改變時也會重新建立按鈕。自動點擊等不到穩定位置，角色在等待時陣亡。</td><td>固定按鈕，只讓裡面的文字浮動。怪物血條單獨更新。修正後兩次完整通關。</td></tr>
+</tbody></table>
+<h2>故意改壞，測試真的會響嗎？</h2>
+<p>每次先從原始檔製作獨立暫存副本，只做一種錯誤，再重跑同一組測試。正常版 17 項全過。拿掉入庫寫入、取消敲鈴換日，各有 2 項失敗。只讓連擊第一刀扣血、鎖死提燈、重試時保留戰利品，各有 1 項失敗。這些錯誤都沒有寫入交付版本。</p>
+<nav><a href="evidence/rules.log">規則測試明細</a><a href="evidence/mutations.log">故障注入紀錄</a><a href="evidence/campaign.log">第一次通關</a><a href="evidence/final.log">最終版通關</a><a href="evidence/touch.log">觸控驗收</a></nav>
+<h2>手機尺寸實測</h2>
+<article class="mobile"><a href="evidence/mobile.png"><img src="evidence/mobile.png" alt="手機白晝"></a><a href="evidence/mobile-gear.png"><img src="evidence/mobile-gear.png" alt="手機換裝"></a><a href="evidence/mobile-night.png"><img src="evidence/mobile-night.png" alt="手機攻擊與閃避"></a></article>
+<p>瀏覽器觸控模擬走過做菜、自吃、換裝、夜戰按鈕、暫停、重新載入與重置。桌機通關使用鍵盤和滑鼠，過程沒有瀏覽器錯誤。未在實體手機測試，也沒有招募真人評分或驗證不同裝置的音訊與效能。</p>
+<aside><strong>下一輪最值得測的選擇</strong><br>這兩次都用煎鍋和提籃通關。按住攻擊、等敵人靠近就能過關，對閃避的要求仍低。最值得觀察的是新玩家會不會為了減速換上提燈，以及換裝後是否願意多跑一趟木箱。</aside>
+<h2>取材與改編</h2>
+<p>依照「整理遊戲上線教學影片」的逐段筆記，選用 Lauren 在 3:46 至 3:51 說明的日夜循環，並以 3:40:51 提到的入庫、敲鈴和出生距離，以及 4:10:15 的連擊判定作為檢查點。原型後續方向是韓式餐攤與植物殭屍。這裡另做海港貓廚師、海洋怪物和三夜挑戰，採用 Three.js，沒有使用直播中的角色或場景素材。為了讓配方可學，料理結果固定，沒有隱藏腐壞或隨機失敗。</p>
+<nav><a href="https://x.com/i/broadcasts/2YRJmylAQLqRZa">Lauren 的原直播</a><a href="https://github.com/garrytan/gstack">Garry Tan 的 gstack</a><a href="https://x.com/0xPontiuz/article/2129232013731176610">Harness Engineering 原文</a></nav>
+<footer><span>月汐食堂　·　本機離線版</span><a href="index.html">回到海島 →</a></footer>
+</main></body></html>
