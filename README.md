@@ -4,6 +4,8 @@
 
 以海港貓廚師為主角的單人 3D 短篇。這是一個獨立設計的瀏覽器遊戲，場景、模型、音效與配樂由程式產生。開啟同層的 [index.html](index.html) 即可在離線狀態遊玩，完整驗收見 [report.html](report.html)。
 
+![月汐食堂料理畫面](evidence/kitchen.png)
+
 本 repo 提供可玩的網頁版、原始碼、測試與截圖。沒有放入 iOS 簽章、Apple 帳號資料或 App Store 交付檔。遊戲原創內容 © 2026 Max Wang；第三方 Three.js 授權見 [THIRD-PARTY-LICENSE.txt](THIRD-PARTY-LICENSE.txt)。
 
 ## 第一輪怎麼玩
